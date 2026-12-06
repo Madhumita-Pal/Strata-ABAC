@@ -1,0 +1,6 @@
+{
+  "name": "Strata ABAC",
+  "description": "Attribute-Based Access Control data access layer, Policy Decision Point workbench, and audit console for multi-tenant analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

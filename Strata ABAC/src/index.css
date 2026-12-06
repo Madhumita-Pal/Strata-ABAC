@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Gaegu", cursive;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #fffcf2;
+  --ink: #1d1d1b;
+  --accent: #ff4d00;
+  --secondary: #0087ff;
+  --mint: #00ffcc;
+  --lime: #afff00;
+  --masked: #ffec00;
+  --ink-faint: rgba(29, 29, 27, 0.12);
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg);
+    color: var(--ink);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-gaegu {
+  font-family: var(--font-display);
+}
+
+.brutal-shadow {
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.brutal-shadow-sm {
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.brutal-shadow-lg {
+  box-shadow: 8px 8px 0 var(--ink);
+}
